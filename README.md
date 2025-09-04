@@ -34,8 +34,11 @@ use Intercom\IntercomClient;
 
 $client = new IntercomClient(
     '<insert_token_here>',
-    null,
-    ['Custom-Header' => 'value']
+    [
+        'headers' => [
+            'Custom-Header' => 'value'
+        ],
+    ]
 );
 ```
 
@@ -72,8 +75,9 @@ use Intercom\IntercomClient;
 
 $client = new IntercomClient(
     '<insert_token_here>',
-    null,
-    ['Intercom-Version' => '1.1']
+    'headers' => [
+        'Intercom-Version' => '1.1',
+    ]
 );
 ```
 
